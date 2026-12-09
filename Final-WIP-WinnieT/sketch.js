@@ -4,6 +4,11 @@
 Name: Winnie Tsao
 Title: Immersion
 
+I really like immersive experiences and would love to work in this field as a media server operator or projection mapping
+person, so I thought it would be fun to create something similar myself. All three scenes are inspired by 3D type videos
+I have seen on Youtube, and other media platforms. Hopefully I did make you feel like you are getting pushed away or 
+sucked into the screen. 
+
 Instructions:
 Move the mouse to move the center.
 Hold the mouse to increase speed.
