@@ -200,7 +200,7 @@ function drawTitle()
     // Dividing lines
     stroke(0, 0, 40);
     strokeWeight(1);
-    line(430, 195, 570, 195);
+    line(width / 2 - 140, 195, width / 2 + 140, 195);
     line(width / 2, 250, width / 2, 455);
 
     noStroke();
