@@ -21,7 +21,7 @@ let scene = 0;
 
 // STORM VARIABLES
 let winds = [];
-let windCount = 650;
+let windCount = 1500;
 
 // CENTER VARIABLES
 let centerX;
@@ -53,17 +53,17 @@ let tunnelSound;
 
 async function setup()
 {
-    createCanvas(1000, 600);
+    createCanvas(windowWidth, windowHeight);
     colorMode(HSB, 360, 100, 100, 255);
 
     // Load fonts
-    titleFont = await loadFont('SpaceGrotesk-Bold.ttf');
-    bodyFont = await loadFont('SpaceGrotesk-Regular.ttf');
+    titleFont = await loadFont('assets/SpaceGrotesk-Bold.ttf');
+    bodyFont = await loadFont('assets/SpaceGrotesk-Regular.ttf');
 
     // Load sounds
-    stormSound = new Audio("storm.mp3");
-    hyperspaceSound = new Audio("space.mp3");
-    tunnelSound = new Audio("tunnel.mp3");
+    stormSound = new Audio("assets/storm.mp3");
+    hyperspaceSound = new Audio("assets/space.mp3");
+    tunnelSound = new Audio("assets/tunnel.mp3");
 
     // Set sounds to loop
     stormSound.loop = true;
