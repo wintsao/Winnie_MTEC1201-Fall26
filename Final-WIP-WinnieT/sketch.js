@@ -5,17 +5,18 @@ Name: Winnie Tsao
 Title: Immersion
 
 Instructions:
-Move the mouse to change the center.
-Hold the mouse to increase the speed.
+Move the mouse to move the center.
+Hold the mouse to increase speed.
 Press 1 for Eye of the Storm.
 Press 2 for Hyperspace.
 Press 3 for Infinity Tunnel.
-Press R to reset the visual.
+Press R to reset.
 Press B to blackout.
 Press H to return to the title interface.
 
 */
 
+// SCENE VARIABLE
 let scene = 0;
 
 // STORM VARIABLES
