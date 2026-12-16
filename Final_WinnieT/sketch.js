@@ -42,7 +42,7 @@ let intensity = 75;
 let contrast = false; //blackout changed to contrast
 
 // LOCK CENTER VARIABLE
-let centerLocked = false;
+let centerLocked = false; //Added
 
 // HYPERSPACE VARIABLES
 let stars = [];
@@ -146,7 +146,9 @@ function draw()
         if (mouseIsPressed)
         {
             speed = 2.5;
-            audioSpeed = 4;
+            audioSpeed = 4; 
+            // Increase audio speed to 4x 
+            // (I tried to make it 2.5x but it sounded almost the same as the original speed)
         }
         else
         {
@@ -154,6 +156,7 @@ function draw()
             audioSpeed = 1;
         }
 
+        // Adjust audio playback rate based on speed
         stormSound.playbackRate = audioSpeed;
         hyperspaceSound.playbackRate = audioSpeed;
         tunnelSound.playbackRate = audioSpeed;
@@ -337,7 +340,6 @@ function keyPressed()
         else if (keyCode == 32) // Spacebar to lock/unlock center
         {
             centerLocked = !centerLocked;
-            return false; // Prevent default spacebar behavior
         }
     }
 }
