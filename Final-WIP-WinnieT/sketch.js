@@ -59,7 +59,7 @@ let tunnelSound;
 async function setup()
 {
     createCanvas(windowWidth, windowHeight);
-    colorMode(HSB, 360, 100, 100, 255);
+    colorMode(HSB, 360, 100, 100, 255); // HSB: Hue(color), saturation, brightness. 
 
     // Load fonts
     titleFont = await loadFont('assets/SpaceGrotesk-Bold.ttf');
@@ -362,16 +362,16 @@ class Wind
     // Initial wind properties
     constructor()
     {
-        this.angle = random(TWO_PI);
-        this.radius = random(30, 800);
+        this.angle = random(TWO_PI); // Random angle. two-pi is 0 to 360 degrees.
+        this.radius = random(30, 800); // Random radius (distance) from the center.
 
-        this.rotationSpeed = random(0.015, 0.025);
-        this.pullSpeed = random(1.5, 3);
+        this.rotationSpeed = random(0.015, 0.025); // Random rotation speed.
+        this.pullSpeed = random(1.5, 3); // Random pull speed.
 
-        this.size = random(0.5, 2.5);
-        this.length = random(40, 150);
+        this.size = random(0.5, 2.5); // Random size for the wind.
+        this.length = random(40, 150); // Random length for the strokes that make up the wind.
 
-        this.windColor = random(190, 230);
+        this.windColor = random(190, 230); // Random color for the wind.
     }
 
     // Move wind
@@ -467,7 +467,7 @@ class Star
     display()
     {
         // Simulate depth
-        let depth = map(this.radius, 0, 800, 0, 1, true);
+        let depth = map(this.radius, 0, 800, 0, 1, true); //
 
         // Adjust brightness, opacity, and thickness based on depth
         let bright = map(depth, 0, 1, 60, 100);
